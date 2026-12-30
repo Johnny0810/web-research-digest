@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "web-research-digest"
+version = "0.1.0"
+description = "Lightweight zero-dependency CLI to search web sources, extract clean text, and export structured Markdown/JSON research digests for AI agents."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Johnny0810" }]
+keywords = ["cli", "search", "research", "ai-agents", "markdown", "stdlib"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Internet :: WWW/HTTP :: Indexing/Search",
+  "Topic :: Text Processing :: Markup",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Johnny0810/web-research-digest"
+Repository = "https://github.com/Johnny0810/web-research-digest"
+Issues = "https://github.com/Johnny0810/web-research-digest/issues"
+
+[project.scripts]
+web-research-digest = "web_research_digest.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
